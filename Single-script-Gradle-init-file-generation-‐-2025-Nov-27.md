@@ -51,5 +51,6 @@ class InternalRepositoryPlugin : Plugin<Gradle> {
 EOF
 
 echo "Maven Central URL override init script created successfully at $HOME/.gradle/init.d/maven-central-url-override.init.gradle.kts"
+
 ```
 
